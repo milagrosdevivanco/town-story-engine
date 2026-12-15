@@ -6,6 +6,10 @@ spec = importlib.util.spec_from_file_location("scene", src); m = importlib.util.
 S = m.build()
 data = S.bake(fps)
 data.setdefault("look", getattr(m, "LOOK", "classic"))
+ex = getattr(m, "EXTRA", {})
+data["extras"] = ex() if callable(ex) else ex
+for fr in data["frames"]:
+    fr["actors"] = {k: v for k, v in fr["actors"].items() if v.get("vis", True)}
 os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
 json.dump(data, open(out, "w"), separators=(",", ":"), default=list)
 print("baked", out, len(data["frames"]), "frames", fps, "fps; cuts:", data["frames"][-1]["cut"])

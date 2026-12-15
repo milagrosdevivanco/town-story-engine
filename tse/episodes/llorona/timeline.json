@@ -1,0 +1,235 @@
+{
+ "s1a": {
+  "id": "s1a",
+  "speaker": "AMARU",
+  "text": "En este pueblo, cuando se escucha a una mujer llorar por las noches, las madres corren a buscar a sus hijos.",
+  "t0": 0.36,
+  "t1": 7.1
+ },
+ "s1b": {
+  "id": "s1b",
+  "speaker": "AMARU",
+  "text": "Porque aquí vive La Llorona, un alma en pena que se roba a los niños creyendo que son los suyos.",
+  "t0": 7.22,
+  "t1": 13.65
+ },
+ "s2a": {
+  "id": "s2a",
+  "speaker": "AMARU",
+  "text": "Cuando llegué, sus habitantes me contaron historias espeluznantes.",
+  "t0": 14.07,
+  "t1": 16.75
+ },
+ "s2b": {
+  "id": "s2b",
+  "speaker": "AMARU",
+  "text": "Una madrugada, doña Carmen encontró a su hija hablando con alguien por la ventana de su habitación.",
+  "t0": 16.87,
+  "t1": 22.37
+ },
+ "s2c": {
+  "id": "s2c",
+  "speaker": "AMARU",
+  "text": "Cuando le preguntó con quién hablaba, la pequeña le respondió que con una señora que estaba buscando a sus hijos.",
+  "t0": 22.49,
+  "t1": 28.92
+ },
+ "s2d": {
+  "id": "s2d",
+  "speaker": "AMARU",
+  "text": "Lo aterrador era que su habitación estaba en el segundo piso.",
+  "t0": 29.22,
+  "t1": 32.83
+ },
+ "s3a": {
+  "id": "s3a",
+  "speaker": "AMARU",
+  "text": "Otro vecino me contó que una noche escuchó a una mujer llorando junto al río.",
+  "t0": 33.31,
+  "t1": 38.18
+ },
+ "s3b": {
+  "id": "s3b",
+  "speaker": "AMARU",
+  "text": "Cuando se acercó para ayudarla, la mujer levantó la cabeza y le preguntó si había visto a sus hijos.",
+  "t0": 38.3,
+  "t1": 44.42
+ },
+ "s3c": {
+  "id": "s3c",
+  "speaker": "AMARU",
+  "text": "El hombre salió corriendo y nunca volvió a acercarse al río de noche.",
+  "t0": 44.66,
+  "t1": 48.9
+ },
+ "s4a": {
+  "id": "s4a",
+  "speaker": "AMARU",
+  "text": "Según cuenta la leyenda, hace muchos años una mujer perdió a sus hijos en las aguas de un río.",
+  "t0": 49.44,
+  "t1": 55.56
+ },
+ "s4b": {
+  "id": "s4b",
+  "speaker": "AMARU",
+  "text": "Desde entonces, su espíritu vaga por las noches, llorando y buscándolos desesperadamente.",
+  "t0": 55.68,
+  "t1": 59.61
+ },
+ "s4c": {
+  "id": "s4c",
+  "speaker": "AMARU",
+  "text": "Pero dicen que, cuando encuentra a otros niños, puede confundirlos con los suyos.",
+  "t0": 59.91,
+  "t1": 64.15
+ },
+ "s5a": {
+  "id": "s5a",
+  "speaker": "AMARU",
+  "text": "Aquella tarde conocí a Mateo, un niño del pueblo que me aseguró que La Llorona no existía.",
+  "t0": 64.69,
+  "t1": 70.18
+ },
+ "s5b": {
+  "id": "s5b",
+  "speaker": "AMARU",
+  "text": "Esa noche, mientras regresábamos a casa, escuchamos un lamento.",
+  "t0": 70.54,
+  "t1": 73.54
+ },
+ "s5c": {
+  "id": "s5c",
+  "speaker": "LLORONA",
+  "text": "¡Ay, mis hijos!",
+  "t0": 74.02,
+  "t1": 77.42
+ },
+ "s5d": {
+  "id": "s5d",
+  "speaker": "AMARU",
+  "text": "Canchita empezó a temblar sobre mi cabeza.",
+  "t0": 77.6,
+  "t1": 79.96
+ },
+ "s5e": {
+  "id": "s5e",
+  "speaker": "AMARU",
+  "text": "Mateo se quedó inmóvil.",
+  "t0": 80.08,
+  "t1": 81.51
+ },
+ "s5f": {
+  "id": "s5f",
+  "speaker": "MATEO",
+  "text": "Es mi mamá.",
+  "t0": 82.05,
+  "t1": 84.45
+ },
+ "s5g": {
+  "id": "s5g",
+  "speaker": "AMARU",
+  "text": "Antes de que pudiera detenerlo, salió corriendo hacia el río.",
+  "t0": 84.63,
+  "t1": 87.94
+ },
+ "s5h": {
+  "id": "s5h",
+  "speaker": "AMARU",
+  "text": "Cuando llegué, vi algo que jamás podré olvidar.",
+  "t0": 88.3,
+  "t1": 90.98
+ },
+ "s6a": {
+  "id": "s6a",
+  "speaker": "AMARU",
+  "text": "Una mujer vestida de blanco sostenía a Mateo de la mano.",
+  "t0": 91.46,
+  "t1": 95.08
+ },
+ "s6b": {
+  "id": "s6b",
+  "speaker": "AMARU",
+  "text": "A su alrededor había varios niños completamente empapados, con los rostros pálidos y los ojos completamente negros.",
+  "t0": 95.2,
+  "t1": 100.69
+ },
+ "s6c": {
+  "id": "s6c",
+  "speaker": "AMARU",
+  "text": "La mujer sonrió y les dijo.",
+  "t0": 100.93,
+  "t1": 102.98
+ },
+ "s6d": {
+  "id": "s6d",
+  "speaker": "LLORONA",
+  "text": "¡Les traje otro hermanito!",
+  "t0": 103.4,
+  "t1": 106.6
+ },
+ "s6e": {
+  "id": "s6e",
+  "speaker": "AMARU",
+  "text": "Salí corriendo de aquel lugar.",
+  "t0": 106.9,
+  "t1": 108.65
+ },
+ "s7a": {
+  "id": "s7a",
+  "speaker": "AMARU",
+  "text": "A la mañana siguiente, Mateo regresó a su casa.",
+  "t0": 109.25,
+  "t1": 112.24
+ },
+ "s7b": {
+  "id": "s7b",
+  "speaker": "AMARU",
+  "text": "Todos estaban felices de encontrarlo sano y salvo.",
+  "t0": 112.36,
+  "t1": 115.04
+ },
+ "s7c": {
+  "id": "s7c",
+  "speaker": "AMARU",
+  "text": "Pero cuando me acerqué a saludarlo, levantó la mirada.",
+  "t0": 115.28,
+  "t1": 118.27
+ },
+ "s7d": {
+  "id": "s7d",
+  "speaker": "AMARU",
+  "text": "Tenía los ojos completamente negros.",
+  "t0": 118.51,
+  "t1": 120.25
+ },
+ "s7e": {
+  "id": "s7e",
+  "speaker": "AMARU",
+  "text": "Y me susurró.",
+  "t0": 120.49,
+  "t1": 121.61
+ },
+ "s7f": {
+  "id": "s7f",
+  "speaker": "MATEO",
+  "text": "Mi mamá dice que esta noche volverá.",
+  "t0": 122.15,
+  "t1": 125.55
+ },
+ "ojos": {
+  "id": "ojos",
+  "t0": 125.55,
+  "t1": 126.95
+ },
+ "negro": {
+  "id": "negro",
+  "t0": 126.95,
+  "t1": 127.55
+ },
+ "titulo": {
+  "id": "titulo",
+  "t0": 127.55,
+  "t1": 130.55
+ },
+ "_end": 130.55
+}
