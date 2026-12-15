@@ -32,3 +32,10 @@
 7. [ ] Biblioteca de cámaras/luces/efectos; solo lo que pidan los próximos episodios.
 8. [ ] Con las referencias aprobadas: crear personajes de Amaru/Canchita/Teo/Rayo (GLB propio por canal, sin mezclar).
 No producir La Llorona completa hasta orden expresa.
+
+## EXP002 La Llorona (producido, dic 2026)
+- Fuente: `tse/episodes/llorona/{lines.py,escena.py}`; `python3 tse/episodes/llorona/lines.py` -> timeline.json (130.6 s, 3917 fotogramas, 81 planos).
+- Flujo: `python3 tse/bake.py tse/episodes/llorona/escena.py tse/work/llorona/bake.json` (~86 s) -> `node tse/render_shots.js tse/work/llorona/bake.json --res 1080x1920 --workers 4` (16 min; solo re-renderiza planos cambiados; `--pick` para baja resolución) -> `python3 tse/audio/make_audio.py tse/episodes/llorona tse/work/llorona/bake.json <out>` y `make_subs.py` -> ffmpeg (crf 27, ~53 MB).
+- Motor: rigs procedurales Roblox (`web/rig.js`), pueblo+río (`web/sets.js`), post (bokeh/bloom/grade) en `web/engine.js`. Luz de relleno ligada a la cámara en todos los looks.
+- Pendiente/limitaciones: duración 130.6 s (>120 objetivo); voces las pone el dueño (ventanas en `guion_tiempos.md`); audio no escuchado por Claude; revisar visualmente planos con cámara cerca de la Llorona en la escena 2 y zonas muy oscuras del río (horizonte negro); Teo/Rayo sin referencias.
+- Los MP4 y fotogramas NO van en git (`tse/work/`, `entregas/`); salen del ZIP/entrega.

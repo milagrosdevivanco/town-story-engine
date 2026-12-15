@@ -11,9 +11,9 @@ en la nube, sin GPU, con el mínimo consumo de IA. Dos canales independientes qu
 Estilos: **Roblox Classic** (humor absurdo, color, montaje rápido) y **Roblox Cinematic** (terror/misterio, luz, sombras, niebla, profundidad de campo). Nada de Minecraft, LEGO ni Pixar.
 
 ## Reglas duras
-1. **No usar sustitutos** para Amaru, Canchita, Teo ni Rayo. Para pruebas técnicas, solo personajes genéricos (`nino_a`, `nino_b`, cast del repo). No reconstruir los personajes originales hasta recibir sus bibliotecas y referencias aprobadas.
+1. **No usar sustitutos** para Amaru, Canchita, Teo ni Rayo. Amaru y Canchita YA están construidos (procedural, `tse/web/rig.js`) según la referencia aprobada del dueño (3 vistas); no rehacerlos. Teo y Rayo: aún sin referencias; no inventarlos.
 2. Sin servicios de pago ni créditos externos. Prohibido Higgsfield y Seedance. Voces definitivas: ElevenLabs (clave solo en `keys.env`, nunca en el chat ni en git).
-3. No producir el episodio completo de La Llorona hasta que el dueño lo ordene; primero la conversión y la prueba cinematográfica.
+3. Episodio EXP002 La Llorona: PRODUCIDO (ver ESTADO_ACTUAL). Las voces las hace el dueño con ElevenLabs; no generar ni instalar TTS. Entregar siempre: MP4 con audio sin voces, MP4 limpio sin audio, subtitulado, SRT, tabla de tiempos, stems.
 4. Blender: descartado (37 s/fotograma en CPU). No investigarlo más. Sus archivos se conservan solo como respaldo/fuente.
 5. No reconstruir lo que ya existe: reutilizar `bounce/core|moves|camera` (animación) y convertir assets con `tse/convert/to_glb.py`.
 6. No sobrescribir destructivamente originales. Los cambios a archivos raíz solo se añaden al final.
