@@ -1,0 +1,1 @@
+{ "name": "town-story-engine-3d", "private": true, "version": "0.1.0", "description": "Town Story Engine: Three.js/WebGL2 renderer (no GPU needed)", "dependencies": { "playwright": "*" } }

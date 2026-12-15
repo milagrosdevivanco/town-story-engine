@@ -11,3 +11,10 @@ cast_lineup.png
 
 # your own recording notes
 FILMING_NOTES.md
+tse/work/
+tse/assets/glb/
+tse/assets/faces/
+node_modules/
+bounce/clips/demo/
+keys.env
+settings.json
