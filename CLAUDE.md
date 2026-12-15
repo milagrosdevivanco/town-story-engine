@@ -68,3 +68,7 @@ Full rules: **bounce/STORY_PIPELINE.md**. Read it before staging a video. The ma
 | `bounce/render/`, `bounce/render/setlib/` | sets (built-in and saved) |
 | `examples/demo/` | the smallest complete example (script.txt + plan.json) |
 | `assets/` | characters, set models, sounds, textures, fonts |
+
+---
+## TSE (Three.js) — leer `tse/CLAUDE.md` primero
+Desde diciembre 2026 la producción se hace con el motor Three.js de `tse/` (Blender se descartó por lentitud en la nube). Antes de cualquier trabajo lee `tse/CLAUDE.md` y `tse/ESTADO_ACTUAL.md`. Las instrucciones de arriba describen el flujo Blender antiguo, que se conserva como respaldo.
